@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-08T09:46:40 IST" name="Suite" finished-at="2025-10-08T09:47:03 IST" duration-ms="23132">
+    <groups>
+    </groups>
+    <test started-at="2025-10-08T09:46:40 IST" name="Test" finished-at="2025-10-08T09:47:03 IST" duration-ms="23132">
+      <class name="TestCases.AccountRegisteratinTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.AccountRegisteratinTest@459f7aa3]" started-at="2025-10-08T09:46:40 IST" name="setup" finished-at="2025-10-08T09:46:44 IST" duration-ms="3745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Registeration()[pri:0, instance:TestCases.AccountRegisteratinTest@459f7aa3]" started-at="2025-10-08T09:46:44 IST" name="Registeration" finished-at="2025-10-08T09:46:48 IST" duration-ms="4314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Registeration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.AccountRegisteratinTest@459f7aa3]" started-at="2025-10-08T09:46:48 IST" name="tearDown" finished-at="2025-10-08T09:46:48 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.AccountRegisteratinTest -->
+      <class name="TestCases.AccountLoginTest">
+        <test-method signature="Login()[pri:0, instance:TestCases.AccountLoginTest@7eb01b12]" started-at="2025-10-08T09:46:48 IST" name="Login" finished-at="2025-10-08T09:47:03 IST" duration-ms="14818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+      </class> <!-- TestCases.AccountLoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
